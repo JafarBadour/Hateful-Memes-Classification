@@ -1,0 +1,5 @@
+# Dataset payload is not redistributed here - download it from
+# https://ai.facebook.com/hatefulmemes after accepting the challenge licence.
+*.jsonl
+img/*
+!img/.gitkeep

@@ -1,0 +1,5 @@
+# Dataset payload is distributed out-of-band - see README.md in this directory.
+hateful/*
+benign/*
+!hateful/.gitkeep
+!benign/.gitkeep

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or either dataset, please cite the paper below."
+title: "Hateful Memes Classification"
+abstract: >-
+  Code, data tooling and experiments for multimodal hateful meme classification,
+  evaluated on the Facebook Hateful Memes Challenge dataset and on a second
+  dataset collected independently for this work.
+authors:
+  - family-names: Badour
+    given-names: Jafar
+    email: j.badour@innopolis.ru
+    affiliation: Innopolis University
+  - family-names: Brown
+    given-names: Joseph Alexander
+    affiliation: Innopolis University
+repository-code: "https://github.com/JafarBadour/Hateful-Memes-Classification"
+keywords:
+  - hateful memes
+  - multimodal classification
+  - hate speech detection
+  - machine learning
+preferred-citation:
+  type: conference-paper
+  title: "Hateful Memes Classification using Machine Learning"
+  authors:
+    - family-names: Badour
+      given-names: Jafar
+    - family-names: Brown
+      given-names: Joseph Alexander
+  collection-title: "2021 IEEE Symposium Series on Computational Intelligence (SSCI)"
+  publisher:
+    name: IEEE
+  year: 2021
+  month: 12
+  start: 1
+  end: 8
+  doi: "10.1109/SSCI50451.2021.9659896"
+  url: "https://ieeexplore.ieee.org/document/9659896"

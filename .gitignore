@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Secrets / local config
+.env
+labelling/server/ocr-api-keys.txt
+tools/telegram-bot/whitelist
+
+# Runtime artefacts
+labelling/server/results
+labelling/server/ErrorLog
+labelling/server/OCR-Dump/
+labelling/server/Volunteers_data/
+scraping/memes/.scrapy/
+analysis/staty/
+
+# Model artefacts (too large for git)
+*.h5
+*.hdf5
+*.ckpt
+*.pkl
+
+# Editors / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
