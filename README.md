@@ -1,7 +1,20 @@
 # Hateful Memes Classification
 
-Code, data tooling and experiments behind **"Hateful Memes Classification using
-Machine Learning"** (Badour & Brown, IEEE SSCI 2021).
+### Hateful Memes Classification using Machine Learning
+
+**Published at IEEE SSCI 2021** &nbsp;·&nbsp; Orlando, Florida
+
+[![Paper](https://img.shields.io/badge/DOI-10.1109%2FSSCI50451.2021.9659896-b31b1b.svg)](https://doi.org/10.1109/SSCI50451.2021.9659896)
+[![Venue](https://img.shields.io/badge/IEEE-SSCI%202021-00629b.svg)](https://ieeexplore.ieee.org/document/9659896)
+[![Challenge](https://img.shields.io/badge/Hateful%20Memes%20Challenge-32%20%2F%203172-ff6f00.svg)](https://ai.meta.com/blog/hateful-memes-challenge-and-data-set/)
+[![Python](https://img.shields.io/badge/python-3.7%2B-3776ab.svg)](https://www.python.org/)
+[![Flutter](https://img.shields.io/badge/Flutter-Android%20%7C%20Web-02569b.svg)](https://flutter.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[Jafar Badour](https://jafarbadour.com), Joseph Alexander Brown
+*Innopolis University, Russia*
+
+---
 
 A meme is multimodal: a visual image plus a textual caption. Neither channel is
 reliably sufficient on its own, and the hateful/benign boundary is often carried
@@ -164,9 +177,6 @@ Specifically:
 - `convert2csv.py` and the `/stats` endpoint disagree on how to aggregate
   votes: `/stats` uses a majority rule, `convert2csv.py` treats a single
   hateful vote as decisive. The exported dataset reflects the latter.
-- No licence has been chosen for this repository's own code. The
-  Facebook dataset carries its own licence, in
-  `data/facebook-hateful-memes/LICENSE.txt`.
 
 ## A note on credentials
 
@@ -175,6 +185,15 @@ bot token, a machine password, and a pool of ocr.space API keys. They have been
 removed from the working tree in favour of environment variables, but **they are
 still in the git history and must be treated as compromised** — rotate them
 rather than relying on this change.
+
+## License
+
+This repository's own code is released under the [MIT License](LICENSE). The
+datasets are not: the Facebook Hateful Memes data carries its own licence, in
+`data/facebook-hateful-memes/LICENSE.txt`, and the independently collected
+Innopolis set consists of memes scraped from the web whose copyright remains
+with their respective owners — it is distributed as research material only. The
+vendored Telegram bot under `tools/telegram-bot/` is third-party code.
 
 ## Contact
 
